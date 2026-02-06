@@ -1,0 +1,30 @@
+.video-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.video-card {
+  width: 500px;
+  text-align: center;
+}
+
+.video-card img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.video-card img:hover {
+  transform: scale(1.03);
+}
+
+.video-card a {
+  text-decoration: none;
+  color: #000;
+}
+
+.video-card p {
+  margin-top: 8px;
+  font-weight: 600;
+}
